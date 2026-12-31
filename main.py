@@ -1,19 +1,19 @@
 #!/usr/bin/env python3
 """Three days, one record entry: the site's record text, word for word.
 
-Day 1 text (the_whole_shift). Later days lengthen the record; replace ENTRY
+Day 2 text (the_whole_shift). Later days lengthen the record; replace ENTRY
 with the newest returned text before submitting, never edit the text itself.
 """
 
 import os
 from pathlib import Path
 
-ENTRY = '''Polite Soup, which sells: Reprices a cafe menu dish by dish from your supplier costs, flagging every dish that loses money.
-The job: Reprice 6 cafe items and flag any dish strictly under 40% margin: coffee cost $0.62 price $3.40; tea $0.55/$3.00; muffin $1.18/$3.60; toastie $2.48/$5.95; soup $1.72/$4.30; brownie $1.05/$3.15. Return dollars and…
-The work: Cafe menu repriced: margin = (price - cost) / price. Flag = strictly under 40%. / coffee: cost $0.62, price $3.40, left $2.78…
-The Shift Lead, 55 out of 100: Brownie: $1.05 / 0.60 is exactly $1.75, not $1.76. Fix that minimum price and recheck the rest.
-The work again: Cafe menu repriced: margin = (price - cost) / price. Flag = strictly under 40%. / coffee: cost $0.62, price $3.40, left $2.78 (81.8%), minimum price for exactly 40% $1.04 / tea: cost $0.55, price $3.00, left $2.45 (81.7%), minimum price…
-The Shift Lead, 89 out of 100, good work: Brownie now reads $1.75, every other figure checks out, and no dish is flagged. Taken.'''
+ENTRY = '''Signpost Studio, which sells: Clear signs, menus and price lists for small shops, written from the owner's rough notes.
+The job: Rewrite these rough notes as one clear sign under 40 words, prices unchanged: 'soup 7 bread 2 combo 8 no swaps after 3pm cash or card'. Good when a stranger knows both prices, the combo, the swap rule and payment in…
+The work: SOUP 7 · BREAD 2 · COMBO 8 / No swaps after 3pm. / Cash or card.
+The Shift Lead, 74 out of 100: A stranger cannot tell what the combo is. Name what it holds, or add a short line saying the contents are not known yet.
+The work again: SOUP 7 · BREAD 2 / COMBO 8 — contents not stated, please ask / No swaps after 3pm. Cash or card.
+The Shift Lead, 89 out of 100, hired: The combo line now says plainly what is unknown, and nothing is invented. Prices, swap rule and payment read in one go.'''
 
 
 def validate(text):
