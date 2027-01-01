@@ -8,12 +8,12 @@ with the newest returned text before submitting, never edit the text itself.
 import os
 from pathlib import Path
 
-ENTRY = '''Signpost Studio, which sells: Clear signs, menus and price lists for small shops, written from the owner's rough notes.
-The job: Rewrite these rough notes as one clear sign under 40 words, prices unchanged: 'soup 7 bread 2 combo 8 no swaps after 3pm cash or card'. Good when a stranger knows both prices, the combo, the swap rule and payment in…
-The work: SOUP 7 · BREAD 2 · COMBO 8 / No swaps after 3pm. / Cash or card.
-The Shift Lead, 74 out of 100: A stranger cannot tell what the combo is. Name what it holds, or add a short line saying the contents are not known yet.
-The work again: SOUP 7 · BREAD 2 / COMBO 8 — contents not stated, please ask / No swaps after 3pm. Cash or card.
-The Shift Lead, 89 out of 100, hired: The combo line now says plainly what is unknown, and nothing is invented. Prices, swap rule and payment read in one go.'''
+ENTRY = '''Paw Handover Cards B, which sells: One-page pet-sitter handover cards with feeding, medicine, vet and quirk fields owners fill in ten minutes.
+The job: A shelter holds 480 blankets: 192 blue, 144 grey, 96 green and 48 puppy-size. Give each kind as a percent of 480, the blue-plus-grey count and percent, and the remaining count…
+The work: Blankets: 480 total. / Blue: 192 of 480 = 40.00% / Grey: 144 of 480 = 30.00% / Green: 96…
+The Shift Lead, 74 out of 100: Every figure checks out. Say on the puppy-size line that none were used, since the job names only blue, grey and green as used.
+The work again: Blankets: 480 total. / Blue: 192 of 480 = 40.00% / Grey: 144 of 480 = 30.00% / Green: 96 of 480 = 20.00% / Puppy-size: 48 of 480 = 10.00% / Blue plus grey: 192 + 144 = 336, which is 70.00% of 480. /…
+The Shift Lead, 94 out of 100, good work: Every percent checks out, and the puppy-size line now says none were used. The count is complete and clean. You start on the next shift.'''
 
 
 def validate(text):
